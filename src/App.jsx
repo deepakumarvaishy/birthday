@@ -388,7 +388,7 @@ function Celebration({ id, config }) {
       <section className={`scene message-scene ${stage === 'message' ? 'scene-active' : ''}`}>
         <article className="glass-card message-card">
           <p className="eyebrow">A note, from the heart</p>
-          <h2>My dearest {config.name},</h2>
+          <h2>dear  {config.name},</h2>
           <p>{config.message}</p>
           <button className="button secondary" type="button" onClick={() => { setStage('gallery'); setBalloons(false) }}>Our memories <span aria-hidden="true">♡</span></button>
         </article>
